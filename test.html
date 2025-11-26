@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0; 
+        }
+
+        header {
+            dispaly: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: white;
+            position: sticky;
+            top: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 100;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            margin: 0 10px;
+            color: rgba(0, 0, 0, 0.882);
+            font-weight: bold;
+        }
+
+        .hero-section {
+            display:flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 10%;
+            background: linear-gradient(to right, #ff9a9e, #fcd34d);
+            min-height: 90vh;
+        }
+
+        .hero-text h1 {
+            font-size: 50px;
+            line-height: 1.2;
+        }
+
+        .hero-text span {
+            color:hotpink;
+            font-weight: bold;
+        }
+
+        .hero-btn {
+            margin-top: 20px
+        }
+
+        .hero-btn a {
+            padding: 12px 25px;
+            background: white;
+            border-radius: 5px;
+            text-decoration: none;
+            color:rgba(0, 0, 0, 0.882);
+            font-weight: bold;
+        }
+
+        .hero-image img{
+            width: 550px;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+     <header>
+        <h2>My Portfolio</h2>
+        <nav>
+           <ul>
+             <li><a href="#">Home</a></li>
+             <li><a href="#">About Me</a></li>
+             <li><a href="#">Resume</a></li>
+             <li><a href="#">Portfolio</a></li>
+             <li><a href="#">Contact</a></li>
+           </ul>
+        </nav>
+     </header>
+
+     <!-- Hero Section (Main Profile)-->
+      <section class="hero-section">
+        <div class="hero-text">
+            <h3>Hello!</h3>
+            <h1>I'm <span>shraddha Garad</span></h1>
+            <h1> I am <strong>.net deveolper</strong></h1>
+
+            <div class="hero-btn">
+                <a href="#">View My Portfolio</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://www.interviewbit.com/blog/wp-content/uploads/2021/08/dot-net-developer-800x390.jpg" alt="Your Photo">
+        </div>
+      </section>
+    
+</body>
+</html>
